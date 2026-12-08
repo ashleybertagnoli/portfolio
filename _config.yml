@@ -11,11 +11,11 @@ title                    : Ashley Bertagnoli
 name                     : Ashley Bertagnoli
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Mechanical engineering student at Cornell passionate about automotive engineering, vehicle dynamics, and embedded systems. "
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: dark # light/default, dark, aqua, or desert
 
 sass:
   style: compressed

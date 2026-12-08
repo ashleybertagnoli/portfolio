@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
+title: Bridge Project
+description: Statics and Mechanics of Materials (ENGRD2020) truss design project. 
 technologies:
   - MATLAB
   - Python
