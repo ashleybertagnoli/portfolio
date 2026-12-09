@@ -424,7 +424,7 @@ A main part of the design was choosing between the different height choices, as 
 ## 9. Final Design Drawing and Engineering Recommendations 
 
 ![Final Truss Design](/assets/images/final_design.jpeg)
-*Figure 13: Final truss design.*
+*Figure 13: Final truss design. Bottom left side is a pin, right end is a roller.*
 
 <br>
 
