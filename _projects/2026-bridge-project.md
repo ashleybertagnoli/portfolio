@@ -30,6 +30,8 @@ I designed and analyzed a lightweight pedestrian bridge that spanned a 12-meter 
 | Support conditions | Pin and roller |
 | Structural configuration | Planar, pin-jointed truss |
 
+*Table 1: Given design parameters*
+
 - The deck would hang below the trusses. 
 - FS of 2 would apply for yielding for every member, as well as buckling for the members in compression.
 - Joints are frictionless pins. 
@@ -46,6 +48,8 @@ First, I had to narrow down the truss types. To do this, I referred  From the sp
 | Lattice, double-intersection | The truss was statically indeterminate. Cannot determine forces from only equilibrium |
 | Baltimore, Pennsylvania, K-truss | Had many extra panels which only benefit layouts spanning more than 12m |
 
+*Table 2: Truss geometry considerations*
+
 This left me with four parallel-chord layouts: Pratt, Howe, Parker, and Warren. 
 
 Pratt
@@ -53,6 +57,8 @@ Pratt
 - Vertical members are in compression, whilst diagonal members are in tension
 
 ![Pratt truss example](/assets/images/Pratt_truss.jpeg)
+
+*Figure 1: Pratt truss example*
 
 <br>
 
@@ -62,6 +68,8 @@ Howe
 
 ![Howe truss example](/assets/images/howe_truss.jpeg)
 
+*Figure 2: Howe truss example*
+
 <br>
 
 Warren
@@ -70,6 +78,8 @@ Warren
 
 ![Warren truss example](/assets/images/warren_truss.jpeg)
 
+*Figure 3: Warren truss example*
+
 <br>
 
 Parker
@@ -77,6 +87,8 @@ Parker
 - Diagonals are in tension, whilst verticals are lightly compressed
 
 ![Parker truss example](/assets/images/parker_truss.jpeg)
+
+*Figure 4: Parker truss example*
 
 <br>
 
@@ -105,16 +117,21 @@ The next step was to determine the optimal number of panels in order to minimize
 | **6** | **2.0 m** | **21** | **12** | **55.3 kg** |
 | 8 | 1.5 m | 29 | 16 | 62.0 kg |
 
+*Table 3: Panel considerations. Chosen members in bold.*
+
 After calculating the values in the table above, I was able to conclude with 6 panels as it minimized the overall mass of the trusses. 
 
 ![Design of the bridge](/assets/images/structrue_design.jpeg)
+
+*Figure 5: Proposed bridge design. Members in tension in blue, compression in red*
 
 ## 3. Free Body Diagrams
 
 **Whole Structure**
 
 ![Free body diagram of the bridge](/assets/images/structrue_fbd.jpeg)
-*Figure 1: Free body diagram of whole structure*
+
+*Figure 6: Free body diagram of whole structure*
 
 Moment about A:
 
@@ -146,6 +163,8 @@ Joint A
 
 <img class="joint-fbd" src="/assets/images/joint_a.jpeg" alt="Joint A FBD">
 
+*Figure 7: Free body diagram of Joint A*
+
 $$\sum F_y: \; 7.50 - 1.25 + 0.7071\,F_{AH} = 0 \;\Rightarrow\; F_{AH} = -8.839 \text{ kN}$$
  
 $$\sum F_x: \; F_{AB} + 0.7071\,F_{AH} = 0 \;\Rightarrow\; F_{AB} = +6.250 \text{ kN}$$
@@ -156,6 +175,8 @@ Joint B
 
 <img class="joint-fbd" src="/assets/images/joint_b.jpeg" alt="Joint B FBD">
 
+*Figure 8: Free body diagram of Joint B*
+
 $$\sum F_x: \; F_{BC} - F_{AB} = 0 \;\Rightarrow\; F_{BC} = +6.250 \text{ kN}$$
  
 $$\sum F_y: \; F_{BH} - 2.50 = 0 \;\Rightarrow\; F_{BH} = +2.500 \text{ kN}$$
@@ -165,6 +186,8 @@ $$\sum F_y: \; F_{BH} - 2.50 = 0 \;\Rightarrow\; F_{BH} = +2.500 \text{ kN}$$
 Joint H
 
 <img class="joint-fbd" src="/assets/images/joint_h.jpeg" alt="Joint H FBD">
+
+*Figure 9: Free body diagram of Joint H*
 
 With F<sub>AH</sub> and F<sub>BH</sub> known, two unknowns remain, and both have horizontal and vertical parts, so the equations are solved together
  
@@ -180,6 +203,8 @@ Joint C
 
 <img class="joint-fbd" src="/assets/images/joint_c.jpeg" alt="Joint C FBD">
 
+*Figure 10: Free body diagram of Joint C*
+
 $$\sum F_x: \; -6.250 + F_{CD} - 0.7071(4.317) = 0 \;\Rightarrow\; F_{CD} = +9.302 \text{ kN}$$
  
 $$\sum F_y: \; 0.7071(4.317) + F_{CI} - 2.50 = 0 \;\Rightarrow\; F_{CI} = -0.552 \text{ kN}$$
@@ -192,6 +217,8 @@ Joint I
 
 <img class="joint-fbd" src="/assets/images/joint_i.jpeg" alt="Joint I FBD">
 
+*Figure 11: Free body diagram of Joint I*
+
 $$\sum F_y: \; -0.0748(-9.328) - (-0.552) - 0.7323\,F_{ID} = 0 \;\Rightarrow\; F_{ID} = +1.707 \text{ kN}$$
  
 $$\sum F_x: \; -0.9972(-9.328) + F_{IJ} + 0.6812(1.707) = 0 \;\Rightarrow\; F_{IJ} = -10.465 \text{ kN}$$
@@ -201,6 +228,8 @@ $$\sum F_x: \; -0.9972(-9.328) + F_{IJ} + 0.6812(1.707) = 0 \;\Rightarrow\; F_{I
 Joint D
 
 <img class="joint-fbd" src="/assets/images/joint_d.jpeg" alt="Joint D FBD">
+
+*Figure 12: Free body diagram of Joint D*
 
 $$\sum F_y: \; 2\,(0.7323)(1.707) + F_{DJ} - 2.50 = 0 \;\Rightarrow\; F_{DJ} = 0$$
  
@@ -224,6 +253,8 @@ Together, the two inner diagonals lift exactly 2.5 kN, so DJ is therefore a zero
 | HC, LE | 2.828 | 4.317 | T |
 | ID, KD | 2.936 | 1.707 | T |
 
+*Table 4: Member force summary*
+
 <br>
 
 ## 5. Material and Cross-Section Selection Justification With Stress Analysis
@@ -238,6 +269,8 @@ For my material considerations, I compared both 6061-T6 Aluminum and A36 Steel (
 | Strength per mass, σ<sub>y</sub>/ρ | **102 kN·m/kg** | 32 kN·m/kg |
 | Buckling efficiency, √E/ρ | **97** | 57 |
 | Stiffness per mass, E/ρ | 25.5 MN·m/kg | 25.5 MN·m/kg |
+
+*Table 5: Material property comparisons. Key properties in bold.*
 
 From the properties, I chose 6061-T6 Aluminium. For the same mass, it is >3x stronger and about 1.7x more efficient than steel with equal stiffness. Additionally, it machines and welds well, and has high corrosion resistance. 
 
@@ -276,6 +309,8 @@ I then put each member into a respective group to describe their place in the tr
 | Diagonals | HC (T) | 4.32 | 2.828 | A ≥ 31 mm² | 25 × 2 mm | A = 144.5 mm² |
 {: .compact-table }
 
+*Table 6: Comparison of required sizes of each member*
+
 <br>
 
 **Stress analysis**
@@ -289,7 +324,8 @@ I then put each member into a respective group to describe their place in the tr
 | Bottom chord | 144.5 | 9.48 T | 65.6 | 24% | **4.21** | — | — |
 | Diagonals | 144.5 | 4.40 T | 30.4 | 11% | **9.07** | — | — |
 {: .compact-table }
-*Bold : governing check*
+
+*Table 7: Stress analysis for each member group. Governing checks in bold.*
 
 As we can see, each member that is in compression is governed by buckling, while the members under tension are all at the minimum tube size and have large yield margins. 
 
@@ -319,6 +355,8 @@ E = 68,900 MPa
 | **Total** | **21** | | | | | | **13.19** |
 {: .compact-table }
 
+*Table 8: Deflection calculations for each member, with total deflection at bottom.*
+
 **Result**
 
 | Load case | Midspan deflection | Limit | Margin |
@@ -326,6 +364,8 @@ E = 68,900 MPa
 | Pedestrian load only | 13.2 mm | 25 mm | 47% |
 | Pedestrian + self-weight | **13.4 mm** | 25 mm | **46%** |
  
+*Table 9: Deflection results.*
+
 The bottom members contribute 6.0 mm, almost half the total. It is the thinnest member carrying the largest tension, so it stretches the most. If we had to reduce any deflection, then making the bottom larger would be the effective change. 
 
 ## 7. Total Structural Mass Calculation
@@ -342,6 +382,8 @@ Mass of each group = ρ × A × L.  <br>  ρ = 2700 kg/m³
 | **Both trusses** | | | **42** | **95.29** | **20.49 × 10⁻³** | **55.3** |
  {: .compact-table }
 
+*Table 10: Calculations of the total structural mass for each member group.*
+
 Weight of a single truss: **271 N** (about 1.8% of the 15 kN it carries)
  
 **Including self-weight**
@@ -356,6 +398,7 @@ I applied half of each parts weight at both of the end joints:
 | D | 23.0 | | | |
 {: .compact-table }
  
+ *Table 11: Total structural mass, including self-weight*
  
 Each reaction rises to **7.64 kN**. Re-solving the joints from the member forces with these extra loads increased every member force by about 2%. Those updated forces are the same ones used in the stress table. Every check still passed the requirements, so no tube size had to change.
 
@@ -374,12 +417,14 @@ A main part of the design was choosing between the different height choices, as 
 | **Parker, 2.00 / 2.15 / 2.15 m** | **Lowered J to match I** | **55.3 kg** | **13.4** | **2.33** | **Passes: Final Choice** |
 {: .compact-table }
 
+*Table 12: Comparison of design iterations. Chosen design iteration in bold*
+
 <br>
 
 ## 9. Final Design Drawing and Engineering Recommendations 
 
 ![Final Truss Design](/assets/images/final_design.jpeg)
-*Figure -: Final truss design*
+*Figure 13: Final truss design.*
 
 <br>
 
@@ -395,6 +440,8 @@ A main part of the design was choosing between the different height choices, as 
 | Bottom chord, diagonals, verticals | 25 mm OD × 2 mm wall |
 | Mass | 27.7 kg each. Total: **55.3 kg**|
  
+*Table 13: Final bridge specifications*
+
 | Requirement | Limit | Value |
 | --- | --- | --- |
 | Factor of safety | ≥ 2.0 | 2.33 |
@@ -402,6 +449,8 @@ A main part of the design was choosing between the different height choices, as 
 | Truss height | 2.0–3.0 m | 2.00–2.15 m |
 | Rigid, determinate, symmetric | Required | m + r = 2j, symmetric |
 | Self-weight | Included | 0.271 kN per truss |
+
+*Table 14: Final bridge limit testing*
 
 **Conclusion and Engineering Recomendations**
 
