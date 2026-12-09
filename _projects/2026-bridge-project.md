@@ -107,7 +107,6 @@ The next step was to determine the optimal number of panels in order to minimize
 
 After calculating the values in the table above, I was able to conclude with 6 panels as it minimized the overall mass of the trusses. 
 
-ADD DIMENSIONED ENGINEERING DRAWING 
 
 ## 3. Free Body Diagrams
 
@@ -405,6 +404,6 @@ A main part of the design was choosing between the different height choices, as 
 
 **Conclusion and Engineering Recomendations**
 
-The final 6-panel Parker truss meets every requirement in the brief using 55.3 kg of 6061-T6 aluminum for both trusses. With self-weight included, its lowest factor of safety is 2.33, in the end posts, and it deflects 13.4 mm at midspan against a 25 mm limit. The most important lesson from the design process was that buckling, not strength, decides the size of this bridge. The compression tubes run at only about a tenth of their yield stress, yet they make up over half the mass. Every design choice that saved weight came from making compression members shorter or less loaded: choosing a Pratt-type layout so the long diagonals stay in tension, keeping the ends at the 2.0 m minimum height, using six panels, and raising the middle of the top chord by just enough (0.15 m) for the verticals to drop to the smallest tube.
+The final 6-panel Parker truss meets every requirement in the brief. It uses 55.3 kg of 6061-T6 aluminum for both trusses. With self-weight included, its lowest factor of safety is 2.33, in the end posts, and it deflects 13.4 mm at midspan against a 25 mm limit. The most important lesson from the design process was that buckling, not strength, decides the size of this bridge. The compression tubes run at only about a tenth of their yield stress, yet they make up over half the mass. Every design choice that saved weight came from making compression members shorter or less loaded: choosing a Pratt-type layout so the long diagonals stay in tension, keeping the ends at the 2.0 m minimum height, using six panels, and raising the middle of the top chord by just enough (0.15 m) for the verticals to drop to the smallest tube.
 
 Before this bridge could be built, several checks outside the scope of this project would be needed. The most important is uneven loading: with a crowd on only half the span, some diagonals could go into compression, and a 25 mm tube that long buckles at under 1 kN, so the diagonals may need to be enlarged. I would also recommend adding cross-bracing between the two top chords to prevent sideways buckling, checking the thin tube walls for local buckling, and designing the bolted gusset-plate connections. Finally, the weight of the deck and floor beams and the bridge's response to footfall vibration should be checked. The 46% deflection margin and the safety factor above 2.0 give some room for these, but each should be verified before construction.
