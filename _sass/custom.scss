@@ -129,16 +129,29 @@ main table {
   border-collapse: collapse;
   font-size: .9375rem;
   margin-bottom: $s-4;
+  border: 1px solid $line;
 }
 
 main th, main td {
   text-align: left;
-  padding: $s-1 $s-2 $s-1 0;
-  border-bottom: 1px solid $line;
+  padding: $s-2;
+  border: 1px solid $line;
   overflow-wrap: anywhere;
 }
 
-main th { font-weight: 600; }
+main th {
+  font-weight: 600;
+  background-color: rgba($ink, .035);
+}
+
+.project table.compact-table {
+  font-size: .75rem;
+}
+
+.project table.compact-table th,
+.project table.compact-table td {
+  padding: .35rem .4rem;
+}
 
 // Bootstrap puts no limit on the width of a picture, so a photo straight from a
 // phone runs off the side of the page. This stops that, everywhere.
