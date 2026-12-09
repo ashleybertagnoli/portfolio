@@ -107,6 +107,7 @@ The next step was to determine the optimal number of panels in order to minimize
 
 After calculating the values in the table above, I was able to conclude with 6 panels as it minimized the overall mass of the trusses. 
 
+![Design of the bridge](/assets/images/structrue_design.jpeg)
 
 ## 3. Free Body Diagrams
 
