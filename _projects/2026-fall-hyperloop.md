@@ -10,4 +10,4 @@ image: /assets/images/hyperloop-logo.png
 imagealt: Cornell hyperloop logo. 
 ---
 
-Currently a work in progress. Stay tuned for more updates. 
+Currently a work in progress. Stay tuned for more updates soon. 
