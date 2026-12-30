@@ -132,10 +132,10 @@ bundle install
 
 Then, to start the server:
 ```bash
-bundle exec jekyll serve
+bundle exec jekyll serve --baseurl ""
 ```
 
-Leave the server running while you work. Most edits appear as soon as you save the file and reload the page. Changes to `_config.yml` are the exception. To pick those up, click into the terminal and press ctrl-c to stop the server, then run the command again.
+The empty `baseurl` is for local preview; the published site uses `/portfolio`. Leave the server running while you work. Most edits appear as soon as you save the file and reload the page. Changes to `_config.yml` are the exception. To pick those up, click into the terminal and press ctrl-c to stop the server, then run the command again.
 
 The server prints the address of your site:
 ```text

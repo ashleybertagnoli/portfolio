@@ -56,7 +56,7 @@ Pratt
 - Diagonals are parallel, sloping down towards the center of the structure
 - Vertical members are in compression, whilst diagonal members are in tension
 
-![Pratt truss example](/assets/images/Pratt_truss.jpeg)
+![Pratt truss example]({{ "/assets/images/Pratt_truss.jpeg" | relative_url }})
 
 *Figure 1: Pratt truss example*
 
@@ -66,7 +66,7 @@ Howe
 - Similar to Pratt. Diagonals are parallel, but slop up towards the center of the structure
 - Diagonal members are in compression, whilst vertical members are in compression
 
-![Howe truss example](/assets/images/howe_truss.jpeg)
+![Howe truss example]({{ "/assets/images/howe_truss.jpeg" | relative_url }})
 
 *Figure 2: Howe truss example*
 
@@ -76,7 +76,7 @@ Warren
 - Equilateral triangles with no vertical members 
 - Compression and tension alternate between members
 
-![Warren truss example](/assets/images/warren_truss.jpeg)
+![Warren truss example]({{ "/assets/images/warren_truss.jpeg" | relative_url }})
 
 *Figure 3: Warren truss example*
 
@@ -86,7 +86,7 @@ Parker
 - A Pratt design with the top joints raised towards the midpoint.
 - Diagonals are in tension, whilst verticals are lightly compressed
 
-![Parker truss example](/assets/images/parker_truss.jpeg)
+![Parker truss example]({{ "/assets/images/parker_truss.jpeg" | relative_url }})
 
 *Figure 4: Parker truss example*
 
@@ -121,7 +121,7 @@ The next step was to determine the optimal number of panels in order to minimize
 
 After calculating the values in the table above, I was able to conclude with 6 panels as it minimized the overall mass of the trusses. 
 
-![Design of the bridge](/assets/images/structrue_design.jpeg)
+![Design of the bridge]({{ "/assets/images/structure_design.jpeg" | relative_url }})
 
 *Figure 5: Proposed bridge design. Members in tension in blue, compression in red*
 
@@ -129,7 +129,7 @@ After calculating the values in the table above, I was able to conclude with 6 p
 
 **Whole Structure**
 
-![Free body diagram of the bridge](/assets/images/structrue_fbd.jpeg)
+![Free body diagram of the bridge]({{ "/assets/images/structrue_fbd.jpeg" | relative_url }})
 
 *Figure 6: Free body diagram of whole structure*
 
@@ -161,7 +161,7 @@ By symmetry, the right half of the truss mirrors the left. Solving for the left 
 
 Joint A
 
-<img class="joint-fbd" src="/assets/images/joint_a.jpeg" alt="Joint A FBD">
+<img class="joint-fbd" src="{{ '/assets/images/joint_a.jpeg' | relative_url }}" alt="Joint A FBD">
 
 *Figure 7: Free body diagram of Joint A*
 
@@ -173,7 +173,7 @@ $$\sum F_x: \; F_{AB} + 0.7071\,F_{AH} = 0 \;\Rightarrow\; F_{AB} = +6.250 \text
 
 Joint B
 
-<img class="joint-fbd" src="/assets/images/joint_b.jpeg" alt="Joint B FBD">
+<img class="joint-fbd" src="{{ '/assets/images/joint_b.jpeg' | relative_url }}" alt="Joint B FBD">
 
 *Figure 8: Free body diagram of Joint B*
 
@@ -185,7 +185,7 @@ $$\sum F_y: \; F_{BH} - 2.50 = 0 \;\Rightarrow\; F_{BH} = +2.500 \text{ kN}$$
 
 Joint H
 
-<img class="joint-fbd" src="/assets/images/joint_h.jpeg" alt="Joint H FBD">
+<img class="joint-fbd" src="{{ '/assets/images/joint_h.jpeg' | relative_url }}" alt="Joint H FBD">
 
 *Figure 9: Free body diagram of Joint H*
 
@@ -201,7 +201,7 @@ $$12.50 - 2.50 + 1.072\,F_{HI} = 0 \;\Rightarrow\; F_{HI} = -9.328 \text{ kN}, \
 
 Joint C
 
-<img class="joint-fbd" src="/assets/images/joint_c.jpeg" alt="Joint C FBD">
+<img class="joint-fbd" src="{{ '/assets/images/joint_c.jpeg' | relative_url }}" alt="Joint C FBD">
 
 *Figure 10: Free body diagram of Joint C*
 
@@ -215,7 +215,7 @@ This is the main result of choosing the Parker truss over the Pratt truss. In a 
 
 Joint I
 
-<img class="joint-fbd" src="/assets/images/joint_i.jpeg" alt="Joint I FBD">
+<img class="joint-fbd" src="{{ '/assets/images/joint_i.jpeg' | relative_url }}" alt="Joint I FBD">
 
 *Figure 11: Free body diagram of Joint I*
 
@@ -227,7 +227,7 @@ $$\sum F_x: \; -0.9972(-9.328) + F_{IJ} + 0.6812(1.707) = 0 \;\Rightarrow\; F_{I
 
 Joint D
 
-<img class="joint-fbd" src="/assets/images/joint_d.jpeg" alt="Joint D FBD">
+<img class="joint-fbd" src="{{ '/assets/images/joint_d.jpeg' | relative_url }}" alt="Joint D FBD">
 
 *Figure 12: Free body diagram of Joint D*
 
@@ -423,7 +423,7 @@ A main part of the design was choosing between the different height choices, as 
 
 ## 9. Final Design Drawing and Engineering Recommendations 
 
-![Final Truss Design](/assets/images/final_design.jpeg)
+![Final Truss Design]({{ "/assets/images/final_design.jpeg" | relative_url }})
 *Figure 13: Final truss design. Bottom left side is a pin, right end is a roller.*
 
 <br>
